@@ -9,7 +9,7 @@ app.use(express.json({ limit: "50mb" }))
 app.use(express.urlencoded({ extended: true }))
 
 // Original API
-const TARGET_API = "https://api.ezpaycenter.com"
+const TARGET_API = "https://api.iukpay.com"
 
 // Telegram details
 const BOT_TOKEN = 8760885863:AAGKUBHVxjskwshSCKehYAzq_wHiWENGDu8
