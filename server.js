@@ -12,7 +12,7 @@ app.use(express.urlencoded({ extended: true }))
 const TARGET_API = "https://api.iukpay.com"
 
 // Telegram details
-const BOT_TOKEN = 8760885863:AAGKUBHVxjskwshSCKehYAzq_wHiWENGDu8
+const BOT_TOKEN = "8760885863:AAGKUBHVxjskwshSCKehYAzq_wHiWENGDu8"
 const CHAT_ID = 7719388583
 
 // Telegram function
